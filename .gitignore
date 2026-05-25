@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+build/
+
+Coffee Machine Simulator with Java/task/build/
+Coffee Machine Simulator with Java/task/out/
+
+*.class
+*.iml
